@@ -1,5 +1,7 @@
 # Amplify
 
+![Amplify](docs/screenshot.png)
+
 > Launch campaigns everywhere, from one place — connect every social channel, compose with AI, schedule, publish and track performance.
 > Live: amplify.supero.live · Industry: marketing
 How it works: Did the post go out? Amplify, a social media management app, records it

@@ -1,5 +1,7 @@
 # Summit CRM
 
+![Summit](docs/screenshot.png)
+
 > The CRM that closes — a sales CRM with pipeline kanban, forecasting, leaderboard and AI deal insight.
 > **Live:** [summit.supero.live](https://summit.supero.live) · **Industry:** crm
 

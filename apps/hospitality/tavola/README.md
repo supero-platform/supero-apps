@@ -1,5 +1,7 @@
 # Tavola
 
+![Tavola](docs/screenshot.png)
+
 > Your table, your order, your way — online ordering, table reservations and loyalty across the Tavola restaurant group.
 > **Live:** [tavola.supero.live](https://tavola.supero.live) · **Industry:** hospitality
 

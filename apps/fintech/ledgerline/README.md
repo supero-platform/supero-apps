@@ -1,5 +1,7 @@
 # Ledgerline
 
+![Ledgerline](docs/screenshot.png)
+
 > Usage-based subscription billing and spend management — MRR analytics, automated dunning, and expense-approval workflows.
 > **Live:** [ledgerline.supero.live](https://ledgerline.supero.live) · **Industry:** fintech
 

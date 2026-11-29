@@ -1,5 +1,7 @@
 # Atelier
 
+![Atelier](docs/screenshot.png)
+
 > The wholesale marketplace where independent brands meet the boutiques that love them.
 > Live: atelier.supero.live · Industry: marketplace
 How it works: Wholesale marketplace app Atelier asks for net terms before a card

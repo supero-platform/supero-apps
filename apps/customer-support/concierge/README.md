@@ -1,5 +1,7 @@
 # Concierge AI
 
+![Concierge](docs/screenshot.png)
+
 > AI-first customer support — deflect with a grounded AI concierge, escalate to humans with full context.
 > **Live:** [concierge.supero.live](https://concierge.supero.live) · **Industry:** customer-support
 

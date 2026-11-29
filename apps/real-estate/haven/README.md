@@ -1,5 +1,7 @@
 # Haven
 
+![Haven](docs/screenshot.png)
+
 > A premium real-estate marketplace and agent platform — find your place, tour homes, and make offers.
 > **Live:** [haven.supero.live](https://haven.supero.live) · **Industry:** real-estate
 

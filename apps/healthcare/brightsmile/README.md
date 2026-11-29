@@ -1,5 +1,7 @@
 # BrightSmile
 
+![BrightSmile](docs/screenshot.png)
+
 > Modern dental care, close to home — book online across our neighborhood clinics, meet your dentist, and keep clinical notes care-team-only.
 > **Live:** [brightsmile.supero.live](https://brightsmile.supero.live) · **Industry:** healthcare
 

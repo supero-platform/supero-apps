@@ -1,5 +1,7 @@
 # Backlot
 
+![Backlot](docs/screenshot.png)
+
 > Film & TV production studio management — where stories get made. Browse the slate, run the shooting schedule, and send call sheets.
 > **Live:** [backlot.supero.live](https://backlot.supero.live) · **Industry:** media
 

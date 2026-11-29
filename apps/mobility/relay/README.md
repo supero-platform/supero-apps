@@ -1,5 +1,7 @@
 # Relay
 
+![Relay](docs/screenshot.png)
+
 > Per-diem healthcare staffing — facilities post shifts, clinicians claim them.
 > **Live:** [relay.supero.live](https://relay.supero.live) · **Industry:** healthcare staffing
 
